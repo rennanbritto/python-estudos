@@ -1,0 +1,20 @@
+[
+    {
+        "cep": "12307-720",
+        "logradouro": "Rua Aliança",
+        "complemento": "",
+        "unidade": "",
+        "bairro": "Vila Aprazível",
+        "localidade": "Jacareí",
+        "uf": "SP",
+        "estado": "São Paulo",
+        "regiao": "Sudeste",
+        "ibge": "3524402",
+        "gia": "3920",
+        "ddd": "12",
+        "siafi": "6589"
+    },
+    {
+        "erro": "true"
+    }
+]
